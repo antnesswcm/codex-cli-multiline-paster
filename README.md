@@ -13,6 +13,8 @@ Avoids manual paste issues such as incorrect behavior, missing lines, broken for
 
 ### 1. Download
 
+[Download from releases](https://github.com/antnesswcm/codex-cli-multiline-paster/releases/)
+
 Put the following files in the same directory:
 - `cxpaste.exe`
 - `cxpaste.ini`
