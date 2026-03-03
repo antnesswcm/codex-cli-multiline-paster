@@ -11,6 +11,8 @@
 
 ### 1. 下载
 
+[从releases下载](https://github.com/antnesswcm/codex-cli-multiline-paster/releases/)
+
 将以下文件放在同一目录：
 - `cxpaste.exe`
 - `cxpaste.ini`
